@@ -1,152 +1,98 @@
-\<!-- ANIMATED HEADER -->
+# Hey, I'm Prajjawal Mishra 👋
 
-\<h1 align="center">⚡ PRAJJAWAL MISHRA\</h1>
+### Data Analyst · AI/ML Engineer · Python Developer
 
-\<h3 align="center">
-&#x20; AI/ML Engineer | Data Analyst | Python Developer
-\</h3>
+I am a Computer Science Engineering student passionate about transforming data into meaningful insights and building intelligent applications using Python, Machine Learning, and AI.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Intelligent+Applications+%F0%9F%A4%96;Learning+Today%2C+Innovating+Tomorrow+%F0%9F%9A%80;Code.+Analyze.+Create.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Intelligent+Applications+%F0%9F%A4%96;Learning+Today%2C+Innovating+Tomorrow+%F0%9F%9A%80;Code.+Analyze.+Create.+Repeat)." alt="Typing SVG" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Data%20Analytics-00D9FF?style=for-the-badge](https://img.shields.io/badge/Focus-Data%20Analytics-00D9FF?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Passion-AI%20%26%20ML-blueviolet?style=for-the-badge](https://img.shields.io/badge/Passion-AI%20%26%20ML-blueviolet?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Open%20to%20Internships-success?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Internships-success?style=for-the-badge)"/>
-\</p>
+I enjoy solving real-world problems, developing practical projects, and continuously improving my technical and analytical skills.
 
 ---
 
-## 👨‍🚀 WHO AM I?
+## 👨‍💻 About Me
 
-Hey there! I'm **Prajjawal Mishra**, a Computer Science Engineering student (2024–2028) who loves exploring the intersection of Data Analytics, Artificial Intelligence, and Software Development.
+- 🎓 B.Tech Computer Science Engineering student (2024–2028).
+- 📊 Aspiring Data Analyst with an interest in Business Intelligence.
+- 🤖 Aspiring AI/ML Engineer passionate about intelligent applications.
+- 💻 Experienced in building Python-based applications and machine learning projects.
+- 📈 Interested in data visualization, predictive analytics, and automation.
+- 🌱 Continuously learning new technologies and improving my problem-solving skills.
+- 🤝 Open to internships, collaborations, and exciting opportunities.
 
-I believe technology becomes powerful when it solves real-world problems.
+## 🎯 Current Focus
 
-- 🔭 Currently building practical AI/ML and Data Analytics projects.
-- 🤖 Exploring Generative AI and intelligent applications.
-- 📊 Working with Python, SQL, Power BI and data visualization.
-- 🧠 Improving problem-solving and development skills.
-- 🎯 Goal: Become a skilled AI/ML Engineer and Data Analyst.
-- 🤝 Open to internships, collaborations and exciting opportunities.
+- Building real-world Data Analytics and AI/ML projects.
+- Strengthening Python, SQL, and Machine Learning skills.
+- Developing interactive dashboards using Power BI.
+- Exploring Generative AI and LLM-powered applications.
+- Improving DSA and software development fundamentals.
+- Preparing for internship and full-time career opportunities.
 
-> "Don't just write code. Build something that makes a difference."
+## 🧰 Technologies & Skills
 
----
-
-## ⚙️ TECH STACK
-
-### 💻 Programming
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,js,mysql,html,css](https://skillicons.dev/icons?i=python,java,js,mysql,html,css)"/>
-\</p>
-
-### 📊 Data Analytics & Visualization
-
-\<p>
-\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\</p>
-
-### 🤖 AI / Machine Learning
-
-\<p>
-\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>
-\</p>
-
-### 🛠️ Tools & Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,flask,streamlit](https://skillicons.dev/icons?i=git,github,vscode,flask,streamlit)"/>
-\</p>
-
----
-
-## 🚀 PROJECTS THAT DEFINE MY JOURNEY
-
-### 01. DashGenius AI
-
-**AI-Powered Data Analytics Platform**
-
-An intelligent dashboard generator that analyzes uploaded datasets, recommends visualizations, generates insights and helps users explore their data.
-
+**Programming Languages**
 - Python
-- Streamlit
+- SQL
+- Java
+- JavaScript
+
+**Data Analytics & Visualization**
+- Power BI
+- Tableau
 - Pandas
-- AI Integration
-- Interactive Visualization
+- NumPy
+- Matplotlib
+- Seaborn
+- Excel
 
-🔗 [Live Application](https://dashgenius-ai.streamlit.app/)
-
-### 02. CarPriceIQ / AutoWorth
-
-**Machine Learning Based Car Price Prediction**
-
-A regression-based application that estimates used-car resale prices using vehicle information and machine learning.
-
-- Python
-- Scikit-learn
+**AI / ML**
+- Machine Learning
 - Linear Regression
-- Flask / Streamlit
-- Pandas
+- Predictive Analytics
+- Data Preprocessing
+- Generative AI
 
-### 03. QuizQuest
+**Tools & Platforms**
+- Git & GitHub
+- VS Code
+- Jupyter Notebook
+- Google Colab
+- Streamlit
+- Flask
+- MySQL
 
-**Interactive Android Quiz Game**
+## 🚀 Featured Projects
 
-An interactive quiz game designed to make learning more engaging through a game-based experience.
+| Project | Description | Technologies |
+|---|---|---|
+| [DashGenius AI](https://github.com/prajjawalmishra05-dev/DashGenius-AI) | AI-powered data analytics and automated dashboard generation. | Python, Streamlit, Pandas |
+| [CarPriceIQ](https://github.com/prajjawalmishra05-dev/CarPriceIQ) | Machine learning application for predicting used car resale prices. | Python, ML, Linear Regression |
+| [Multiplayer Tic Tac Toe](https://github.com/prajjawalmishra05-dev/Multiplayers--TikTacToe-Android.Game) | Interactive multiplayer Tic Tac Toe game. | HTML, CSS, JavaScript |
+| [QuizQuest](https://github.com/prajjawalmishra05-dev/QuizQuest-Android-Game) | Interactive Android quiz game designed for learning and entertainment. | JavaScript |
 
-### 04. Multiplayer Tic Tac Toe
+## 🏆 Certifications & Training
 
-**Interactive Multiplayer Gaming Project**
-
-A multiplayer Tic Tac Toe experience focused on game logic, user interaction and responsive design.
-
----
-
-## 📚 CERTIFICATIONS & LEARNING
-
-- IBM Virtual Internship – Artificial Intelligence.
 - Deloitte Data Analytics Virtual Job Simulation – Forage.
+- IBM Virtual Internship in Artificial Intelligence.
 - The Ultimate Job-Ready AI-Powered Data Analytics Course – CodeWithHarry.
-- Python for Data Science – 60-Hour Summer Training.
+- 60-Hour Summer Training in Python for Data Science.
 - GUVI + HCL Collaboration Certificate.
 
----
+## 📊 GitHub Statistics
 
-## 📈 GITHUB PERFORMANCE
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prajjawalmishra05-dev&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=prajjawalmishra05-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=prajjawalmishra05-dev\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prajjawalmishra05-dev&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=prajjawalmishra05-dev\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prajjawalmishra05-dev&layout=compact&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=prajjawalmishra05-dev&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=prajjawalmishra05-dev\&theme=tokyonight\&hide_border=true)"/>
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=prajjawalmishra05-dev&theme=tokyonight&hide_border=true)
 
----
+## 🤝 Let's Connect
 
-## 🌐 CONNECT WITH ME
-
-\<p align="center">   \<a href="[https://github.com/prajjawalmishra05-dev](https://github.com/prajjawalmishra05-dev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+- 💻 GitHub: [@prajjawalmishra05-dev](https://github.com/prajjawalmishra05-dev)
+- 💼 LinkedIn: Add your LinkedIn profile URL here.
+- 🌐 Portfolio: Add your portfolio URL here.
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:6A5ACD&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,100:6A5ACD\&height=120\&section=footer)"/>
-\</p>
+### "Turning Data into Insights, and Ideas into Intelligent Solutions." 🚀
 
-\<h3 align="center">⚡ THINK BIG. CODE SMART. BUILD THE FUTURE.\</h3>
-
-\<p align="center">
-&#x20; ⭐ If you find my projects interesting, consider giving them a star!
-\</p>
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
