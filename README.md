@@ -2,7 +2,7 @@
 
 ### Data Analyst · AI/ML Engineer 
 
-I am a Computer Science Engineering student passionate about transforming data into meaningful insights and building intelligent applications using Python, Machine Learning, and AI(Artificial Intelligence).
+I am a Computer Science (AI-ML) Engineering student passionate about transforming data into meaningful insights and building intelligent applications using Python, Machine Learning, and AI(Artificial Intelligence).
 
 I enjoy solving real-world problems, developing practical projects, and continuously improving my technical and analytical skills.
 
@@ -10,7 +10,7 @@ I enjoy solving real-world problems, developing practical projects, and continuo
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering student (2024–2028).
+- 🎓 B.Tech Computer Science (AI-ML) Engineering student (2024–2028).
 - 📊 Aspiring Data Analyst with an interest in Business Intelligence.
 - 🤖 Aspiring AI/ML Engineer passionate about intelligent applications.
 - 💻 Experienced in building Python-based applications and machine learning projects.
@@ -33,7 +33,7 @@ I enjoy solving real-world problems, developing practical projects, and continuo
 - Python
 - SQL
 - Java
-- JavaScript
+
 
 **Data Analytics & Visualization**
 - Power BI
@@ -56,9 +56,12 @@ I enjoy solving real-world problems, developing practical projects, and continuo
 - VS Code
 - Jupyter Notebook
 - Google Colab
-- Streamlit
+- Streamlit Community cloud
 - Flask
 - MySQL
+- Netlify
+- Vercel
+  
 
 ## 🚀 Featured Projects
 
