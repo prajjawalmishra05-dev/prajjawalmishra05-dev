@@ -1,8 +1,8 @@
 # Hey, I'm Prajjawal Mishra 👋
 
-### Data Analyst · AI/ML Engineer · Python Developer
+### Data Analyst · AI/ML Engineer 
 
-I am a Computer Science Engineering student passionate about transforming data into meaningful insights and building intelligent applications using Python, Machine Learning, and AI.
+I am a Computer Science Engineering student passionate about transforming data into meaningful insights and building intelligent applications using Python, Machine Learning, and AI(Artificial Intelligence).
 
 I enjoy solving real-world problems, developing practical projects, and continuously improving my technical and analytical skills.
 
